@@ -1,0 +1,9 @@
+{
+  "footprint_radius": 0.275,
+  "max_vel_x": 0.5,
+  "max_vel_theta": 0.6,
+  "acc_lim_x": 0.2,
+  "description": "C1: a free doorway connects two rooms; the robot adjusts away from the right wall and proceeds through the doorway.",
+  "source": "RAAD 2022 figure raad_c1_costmap.png",
+  "note": "Robot pose and global plan are a reconstruction; only the costmap (instance of interest) is taken from the paper figure."
+}

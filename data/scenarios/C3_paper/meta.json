@@ -1,0 +1,9 @@
+{
+  "footprint_radius": 0.275,
+  "max_vel_x": 0.5,
+  "max_vel_theta": 0.6,
+  "acc_lim_x": 0.2,
+  "description": "C3: a table, box and wall form two doorways; the right one is blocked by a trash can, forcing a detour through the free doorway.",
+  "source": "RAAD 2022 figure raad_c3_costmap.png",
+  "note": "Robot pose and global plan are a reconstruction; only the costmap (instance of interest) is taken from the paper figure."
+}

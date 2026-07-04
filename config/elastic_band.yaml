@@ -1,0 +1,19 @@
+# Default gains for the deterministic elastic-band black-box planner.
+# These mirror the role of the TIAGo TEB parameters used in the original work
+# (see sim/nav2_params.yaml for the full-fidelity TEB configuration).
+elastic_band:
+  iterations: 60          # fixed -> deterministic
+  node_spacing: 0.15      # m, ~ dt_ref(0.3) * max_vel_x(0.5)
+  clearance_margin: 0.2   # m, obstacles deflect the band within footprint+this
+  w_smooth: 0.1           # elastic contraction toward neighbours
+  w_clearance: 1.0        # repulsion away from obstacles (TEB weight_obstacle)
+  w_viapoint: 0.5         # pull toward the global plan (TEB weight_viapoint)
+  step: 1.0
+  max_step: 0.05          # m, max per-node displacement per iteration
+  lateral_probe: 0.4      # m, sideways clearance probe distance
+
+robot:
+  footprint_radius: 0.275 # m (TIAGo circular footprint)
+  max_vel_x: 0.5          # m/s
+  max_vel_theta: 0.6      # rad/s
+  acc_lim_x: 0.2          # m/s^2

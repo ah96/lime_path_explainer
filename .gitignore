@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# ROS2 / colcon
+build/
+install/
+log/
+
+# Reproduction outputs
+outputs/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store

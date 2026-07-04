@@ -1,0 +1,15 @@
+# Core (headless) dependencies. Install into the Python interpreter that runs
+# the explanation pipeline (e.g. `~/venvamar`):
+#     pip install -r requirements.txt
+#
+# rclpy is intentionally NOT listed: it ships with ROS2 and is only needed for
+# the optional live node, not for the headless reproduction.
+numpy>=1.24
+scipy>=1.10
+scikit-learn>=1.3
+scikit-image>=0.22,<0.25
+matplotlib>=3.6
+opencv-python>=4.6
+pandas>=1.5
+shapely>=2.0
+pillow>=9.0

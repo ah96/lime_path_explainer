@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "lime_path_explainer: Explaining Local Path Plans Using LIME (ROS2)"
+authors:
+  - family-names: Halilovic
+    given-names: Amar
+    affiliation: Ulm University
+  - family-names: Lindner
+    given-names: Felix
+    affiliation: Ulm University
+preferred-citation:
+  type: conference-paper
+  title: "Explaining Local Path Plans Using LIME"
+  authors:
+    - family-names: Halilovic
+      given-names: Amar
+    - family-names: Lindner
+      given-names: Felix
+  collection-title: "Advances in Service and Industrial Robotics (RAAD 2022)"
+  year: 2022
+  publisher:
+    name: Springer

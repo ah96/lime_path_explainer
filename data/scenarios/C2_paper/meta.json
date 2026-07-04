@@ -1,0 +1,9 @@
+{
+  "footprint_radius": 0.275,
+  "max_vel_x": 0.5,
+  "max_vel_theta": 0.6,
+  "acc_lim_x": 0.2,
+  "description": "C2: the doorway is blocked by a chair, so the robot cannot progress; it stops and rotates to try to go left.",
+  "source": "RAAD 2022 figure raad_c2_costmap.png",
+  "note": "Robot pose and global plan are a reconstruction; only the costmap (instance of interest) is taken from the paper figure."
+}

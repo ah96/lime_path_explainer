@@ -1,0 +1,36 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>lime_path_explainer</name>
+  <version>0.1.0</version>
+  <description>
+    Explaining local path plans using LIME. ROS2 reconstruction of the RAAD 2022
+    paper "Explaining Local Path Plans Using LIME" (Halilovic and Lindner): LIME
+    is applied to a robot's local costmap to explain how obstacles drive the
+    local planner's deviation from the global plan. The core runs headless; an
+    optional rclpy node exposes it live.
+  </description>
+
+  <maintainer email="amar.halilovic@uni-ulm.de">Amar Halilovic</maintainer>
+  <license>MIT</license>
+  <url type="website">https://github.com/</url>
+
+  <buildtool_depend>ament_python</buildtool_depend>
+
+  <!-- Optional ROS2 node dependencies (the headless core needs none of these). -->
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>std_msgs</exec_depend>
+  <exec_depend>nav_msgs</exec_depend>
+  <exec_depend>geometry_msgs</exec_depend>
+  <exec_depend>sensor_msgs</exec_depend>
+  <exec_depend>visualization_msgs</exec_depend>
+
+  <test_depend>ament_copyright</test_depend>
+  <test_depend>ament_flake8</test_depend>
+  <test_depend>ament_pep257</test_depend>
+  <test_depend>python3-pytest</test_depend>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>
